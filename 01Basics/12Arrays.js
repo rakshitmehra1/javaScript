@@ -28,6 +28,40 @@ console.log("B ",arrnew);
 console.log(arrnew.splice(1,3));
 console.log("C ",arrnew);
 
+const marvel_heros=["thor","ironman","hulk"]
+const dc_heros=["superman","batman","flash"]
+const arr4=[1,2,3,4]
+// marvel_heros.push(dc_heros,arr4) //can add 1 or more element in array
+
+const all=marvel_heros.concat(dc_heros,arr4) //work as extend in python
+// major diff in push and concat is that push modifies existing array but concat create new array 
+console.log(all);  //add array as elememt 
+
+// SPREAD
+const arr_spread=[...marvel_heros,...dc_heros,...arr4] 
+// in ... is spread and it frees all elements
+console.log(arr_spread);
+
+// FLAT
+const arr_flat=[1,2,3,[4,5,6],7,8,[1,2,4,[6,7,8]]]
+console.log(arr_flat.flat(Infinity)); //in flat we give depth ie how much depth it go we can also assign infinity
+
+console.log(Array.isArray("rakshit"))
+console.log(Array.from("rakshit")); //convert str into array
+console.log(Array.of("rakshit")); //also convert str into array
+
+let score1=100
+let score2=200
+let score3=300
+console.log(Array.of(score1,score2,score3));
+
+console.log(Array.from({name:"rakshit",age:19})); //cant read object sp return empty array
+
+
+
+
+
+
 
 
 
