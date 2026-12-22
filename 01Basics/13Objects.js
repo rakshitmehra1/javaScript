@@ -56,5 +56,19 @@ console.log(jsuser.greeting()); //now it is function so () require
 console.log(jsuser.greeting2());
 
 
+//DE STRUCTURE => it help basically while accessing some value in object by short form
+const course={
+    name:"js course",
+    language:"hindi",
+    courseInstructor:"Hitesh",
+}
+console.log(course.courseInstructor);
+// destructure
+// const {courseInstructor}=course
+// console.log(courseInstructor); //now i can directly access by courseinstuctor
+
+const {courseInstructor:inst}=course //now  :this help it to make short form now i can access through inst
+
+console.log(inst);
 
 
